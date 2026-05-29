@@ -30,6 +30,8 @@ Goleta, CA · [LinkedIn](https://www.linkedin.com/in/kikitip/) · `bensonkikitip
 
 **codeclaude** *(private)* — Engineering-focused counterpart to claudePM. TDD discipline, planning protocol, git guardrails, and an engineering skill tree. Same operating-system pattern, different mandate.
 
+**bestbenson** *(private)* — Turns Claude into a personal assistant with genuine memory. Drafts emails, schedules calendar events, and tracks tasks. The key design constraint: it never forgets — everything you've shared persists across sessions. Daily structure built in: morning briefings with priorities and encouragement, evening reflections, and ongoing tracking for personal goals like weight and exercise. Same operating-system approach as claudePM and codeclaude, applied to the whole life instead of a single function.
+
 ---
 
 ### How I work
