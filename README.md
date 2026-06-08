@@ -26,7 +26,7 @@ Goleta, CA · [LinkedIn](https://www.linkedin.com/in/kikitip/) · `bensonkikitip
 
 ### PM & AI Tooling
 
-**[claudePM](https://github.com/bensonkikitip/claudePM)** — A file-based operating system that turns [Claude Code](https://claude.com/claude-code) into a PM thinking partner. Enforces causality language (Feature → Behavior → Outcome), routes requests through a skill tree to specialized playbooks (sprint planning, user research synthesis, strategic framing, metrics design), and loads workspace state on demand. Built to make my own PM workflows compound.
+**[claudePM]** *(private)* — A file-based operating system that turns [Claude Code](https://claude.com/claude-code) into a PM thinking partner. Enforces causality language (Feature → Behavior → Outcome), routes requests through a skill tree to specialized playbooks (sprint planning, user research synthesis, strategic framing, metrics design), and loads workspace state on demand. Built to make my own PM workflows compound.
 
 **codeclaude** *(private)* — Engineering-focused counterpart to claudePM. TDD discipline, planning protocol, git guardrails, and an engineering skill tree. Same operating-system pattern, different mandate.
 
